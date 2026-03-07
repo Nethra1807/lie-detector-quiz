@@ -9,7 +9,7 @@ Built using **Python and Streamlit**, the app asks behavioral questions and gene
 
 You can try the deployed app here:
 
-**[Open the Lie Detector Quiz](lie-detector-quiz.streamlit.app)**
+**[Open the Lie Detector Quiz](https://lie-detector-quiz.streamlit.app/)**
 
 ---
 
